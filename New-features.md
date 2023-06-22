@@ -1,3 +1,3 @@
 Language added : 
 
-french
+* french

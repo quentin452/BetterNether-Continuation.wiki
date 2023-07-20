@@ -1,1 +1,1 @@
-nothing
+Fix crash on startup with nanex's mobs

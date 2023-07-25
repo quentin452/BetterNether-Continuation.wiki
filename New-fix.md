@@ -1,7 +1,10 @@
 # Reported in the official repo
 
 Fix [#13](https://github.com/Rebirth-of-the-Night/BetterNether/issues/13)
+
 Fix [#12](https://github.com/Rebirth-of-the-Night/BetterNether/issues/12)
+
+Fix [#6](https://github.com/Rebirth-of-the-Night/BetterNether/issues/6)
 
 # Reported in the unofficial repo
 
